@@ -289,3 +289,82 @@ form button {
 
 /* ---------- PART 10: Responsive design ---------- */
 /* @media (max-width: 640px) { ... } */
+
+/* Removes default list styling so navigation items can be laid out cleanly in Part 7 */
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Uses uppercase Roman numerals for ordered event lists */
+.event-list {
+  list-style-type: upper-roman;
+}
+
+/* Styles event list markers in rich brand brown and bold weight for readability */
+.event-list li::marker {
+  color: var(--brown);
+  font-weight: bold;
+}
+
+/* Uses square markers inside the item flow for feature lists */
+.feature-list {
+  list-style-type: square;
+  list-style-position: inside;
+}
+
+/* Adds a dashed divider between adjacent feature items without putting one above the first item */
+.feature-list li + li {
+  border-top: 1px dashed var(--brown);
+  padding-top: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+/* Makes the menu table span full width with collapsed borders for crisp cell lines */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Gives table cells comfortable spacing and left alignment for scannability */
+th,
+td {
+  padding: 0.65rem 0.85rem;
+  text-align: left;
+}
+
+/* Highlights the header row with a dark brown background and high-contrast white text */
+thead th {
+  background-color: var(--brown-dark);
+  color: #ffffff;
+}
+
+/* Alternates row shading in tbody for easier scanning across columns */
+tbody tr:nth-child(even) {
+  background-color: var(--cream);
+}
+
+/* Provides visual hover feedback when a user moves across a table row */
+tbody tr:hover {
+  background-color: rgba(107, 62, 38, 0.12);
+}
+
+/* Emphasizes item names in the first column so rows are easy to scan */
+th:first-child,
+td:first-child {
+  font-weight: bold;
+}
+
+/* Aligns price values in the last column to the right for clean decimal alignment */
+th:last-child,
+td:last-child {
+  text-align: right;
+}
+
+/* Places the table caption below the table and italicizes it for subtle labeling */
+caption {
+  caption-side: bottom;
+  font-style: italic;
+  margin-top: 0.5rem;
+}
