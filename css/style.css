@@ -426,3 +426,7 @@ caption {
   color: #1a1a1a;
   cursor: pointer;
 }
+.btn {
+  background-color: #f5b301 !important;
+  color: #1a1a1a !important;
+}
