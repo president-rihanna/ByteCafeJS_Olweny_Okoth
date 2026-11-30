@@ -45,7 +45,8 @@ a {
   flex-wrap: wrap;
   gap: 1rem;
   padding: 1rem 1.5rem;
-  background: #4a2c1a;
+  background:var(--brown-dark);
+
   
 }
 .logo {
@@ -467,4 +468,40 @@ nav a,
   background-color: #f5b301 !important;
   color: #1a1a1a !important;
 
+}
+/* HEADER - dark brown, white text */
+.site-header {
+  background: #4A2C1A;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+}
+.site-header .logo span {
+  color: white !important;
+  font-size: 18px;
+  font-weight: bold;
+}
+.nav-list { display: flex; gap: 20px; list-style: none; }
+.nav-list a { color: white !important; text-decoration: none; }
+
+/* HERO - brown box, white text */
+.hero {
+  background: #8B5A2B;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+.hero h1 { color: white !important; font-size: 32px; }
+.hero .tagline { color: white !important; margin: 10px 0 20px; }
+
+/* YELLOW BUTTON */
+.btn-primary {
+  background: #FFC107 !important;
+  color: #333 !important;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
 }
