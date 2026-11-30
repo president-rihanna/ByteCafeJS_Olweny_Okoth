@@ -110,7 +110,7 @@ main > section {
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 1.5rem;
 }
-
+     
 /* ---------- PART 5 & 9: Card box model + badge ---------- */
 .card {
   position:relative;
@@ -121,14 +121,97 @@ main > section {
   box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
 
+/* ---------- PART 4: Custom properties (colours, radius) ---------- */
+:root {
+  /* Defines reusable café theme colours and corner radius in one central place */
+  --brown: #6b3e26;
+  --cream: rgb(253 246 236);
+  --gold: hsl(42 86% 63%);
+  --brown-dark: #3e2214;
+  --text: #221812;
+}
+
+
+
+/* Gives headings a classic serif font stack and the main brown brand colour */
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--brown);
+}
+
+/* Makes section h2 headings larger and centred */
+h2 {
+  font-size: 2rem;
+  text-align: center;
+}
+
+/* Adds a small decorative gold bar beneath each h2 heading */
+h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin: 0.5rem auto 0;
+  background-color: var(--gold);
+}
+
+/* Prevents wide images from overflowing containers and removes inline bottom gap */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Styles unvisited links in the primary brown colour */
+a:link {
+  color: var(--brown);
+}
+
+/* Distinguishes visited links with a darker brown tone */
+a:visited {
+  color: var(--brown-dark);
+}
+
+/* Highlights hovered links using the dark text colour */
+a:hover {
+  color: var(--text);
+}
+
+/* Preserves a clear keyboard focus ring for accessibility */
+a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* Gives active (pressed) links a clear visual state */
+a:active {
+  color: var(--brown);
+}
 
 /* ---------- PART 6: Menu table ---------- */
 
 
 /* ---------- PART 6: Lists ---------- */
+.card-list{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(260px, 1 fr)) ;
+gap: 1.5rem;
+}
+
 
 
 /* ---------- PART 8: Booking form (grid) ---------- */
+.booking-form{
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 1.5rem;
+  border-radius: var(--radius,12px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+
+}
 
 
 /* ---------- Footer ---------- */
@@ -140,8 +223,7 @@ footer {
   margin-top: 2rem;
 }
 
-/* ---------- PART 10: Responsive design ---------- */
-/* @media (max-width: 640px) { ... } */
+
 /* ---------- PART 6: Lists ---------- */
 ul {
   list-style: none;
