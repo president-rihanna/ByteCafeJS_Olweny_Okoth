@@ -282,4 +282,132 @@ form button {
   border-radius: 6px;
   padding: 4px 8px;
   transform: rotate(8deg);
+<<<<<<< HEAD
+=======
+}
+
+
+/* ---------- PART 10: Responsive design ---------- */
+/* @media (max-width: 640px) { ... } */
+
+/* Removes default list styling so navigation items can be laid out cleanly in Part 7 */
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Uses uppercase Roman numerals for ordered event lists */
+.event-list {
+  list-style-type: upper-roman;
+}
+
+/* Styles event list markers in rich brand brown and bold weight for readability */
+.event-list li::marker {
+  color: var(--brown);
+  font-weight: bold;
+}
+
+/* Uses square markers inside the item flow for feature lists */
+.feature-list {
+  list-style-type: square;
+  list-style-position: inside;
+}
+
+/* Adds a dashed divider between adjacent feature items without putting one above the first item */
+.feature-list li + li {
+  border-top: 1px dashed var(--brown);
+  padding-top: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+/* Makes the menu table span full width with collapsed borders for crisp cell lines */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Gives table cells comfortable spacing and left alignment for scannability */
+th,
+td {
+  padding: 0.65rem 0.85rem;
+  text-align: left;
+}
+
+/* Highlights the header row with a dark brown background and high-contrast white text */
+thead th {
+  background-color: var(--brown-dark);
+  color: #ffffff;
+}
+
+/* Alternates row shading in tbody for easier scanning across columns */
+tbody tr:nth-child(even) {
+  background-color: var(--cream);
+}
+
+/* Provides visual hover feedback when a user moves across a table row */
+tbody tr:hover {
+  background-color: rgba(107, 62, 38, 0.12);
+}
+
+/* Emphasizes item names in the first column so rows are easy to scan */
+th:first-child,
+td:first-child {
+  font-weight: bold;
+}
+
+/* Aligns price values in the last column to the right for clean decimal alignment */
+th:last-child,
+td:last-child {
+  text-align: right;
+}
+
+/* Places the table caption below the table and italicizes it for subtle labeling */
+caption {
+  caption-side: bottom;
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
+/* Adapts layout for phone screens so content stacks cleanly without cramped columns or horizontal overflow */
+@media (max-width: 640px) {
+  /* Turns off sticky positioning and stacks header items vertically to save vertical screen space */
+  header {
+    position: static;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  /* Centers and wraps navigation links so they stay legible on narrow screens */
+  nav,
+  .nav-list {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  /* Reduces hero padding so text and buttons fit comfortably on small viewports */
+  .hero {
+    padding: 2rem 1rem;
+  }
+
+  /* Stacks booking form controls into a single column with left-aligned labels for easy tapping */
+  form,
+  .booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  form label,
+  .booking-form label {
+    text-align: left;
+  }
+
+  /* Hides the Description column on narrow screens so the menu table stays readable without sideways scrolling */
+  th:nth-child(2),
+  td:nth-child(2) {
+    display: none;
+  }
+>>>>>>> 36e1e6da2cd8f85c0c3905e66efbe55538c99c80
 }
