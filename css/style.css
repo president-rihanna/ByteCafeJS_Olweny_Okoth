@@ -505,31 +505,26 @@ nav a,
   font-weight: bold;
   display: inline-block;
 }
-/* SPECIALS - SIDE BY SIDE */
-.specials {
-  text-align: center;
-  padding: 30px 20px;
-}
-
-.cards, .specials-grid, .special-list {
+/* SPECIALS - SIDE BY SIDE - REAL NAMES */
+.card-list {
   display: flex !important;
   flex-direction: row !important;
   gap: 20px;
   justify-content: center;
-  align-items: stretch;
+  flex-wrap: wrap;
 }
 
-.card, .special-card {
-  width: 230px;
+.card {
+  width: 230px !important;
+  flex: none !important;
   background: white;
   border-radius: 10px;
   padding: 15px;
   text-align: left;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-  flex-shrink: 0;
 }
 
-.card img, .special-card img {
+.card img {
   width: 100%;
   border-radius: 8px;
 }
