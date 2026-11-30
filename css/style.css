@@ -118,7 +118,7 @@ main > section {
   padding: 1rem;
   border: 1px solid #ddd;
   border-radius: var(--radius, 12px);
-  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
 
 /* ---------- PART 4: Custom properties (colours, radius) ---------- */
@@ -187,32 +187,31 @@ a:active {
   color: var(--brown);
 }
 
-
-/* ---------- PART 7 & 9: Header (flexbox + sticky) ---------- */
-
-
-/* ---------- PART 6 & 7: Navigation list ---------- */
-
-
-/* ---------- Hero & buttons ---------- */
-
-
-/* ---------- Main sections ---------- */
-
-
-/* ---------- PART 8: Cards (grid) ---------- */
-
-
-/* ---------- PART 5 & 9: Card box model + badge ---------- */
-
-
 /* ---------- PART 6: Menu table ---------- */
 
 
 /* ---------- PART 6: Lists ---------- */
+.card-list{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(260px, 1 fr)) ;
+gap: 1.5rem;
+}
+
 
 
 /* ---------- PART 8: Booking form (grid) ---------- */
+.booking-form{
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 1.5rem;
+  border-radius: var(--radius,12px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+
+}
 
 
 /* ---------- Footer ---------- */
@@ -224,8 +223,7 @@ footer {
   margin-top: 2rem;
 }
 
-/* ---------- PART 10: Responsive design ---------- */
-/* @media (max-width: 640px) { ... } */
+
 /* ---------- PART 6: Lists ---------- */
 ul {
   list-style: none;
@@ -284,6 +282,8 @@ form button {
   border-radius: 6px;
   padding: 4px 8px;
   transform: rotate(8deg);
+
+  
 }
 
 
@@ -409,6 +409,7 @@ caption {
   td:nth-child(2) {
     display: none;
   }
+
 }
 
 /* Smoothly animates background colour changes on buttons and navigation links */
