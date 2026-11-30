@@ -36,6 +36,9 @@ a {
 }
 /* ---------- PART 7 & 9: Header (flexbox + sticky) ---------- */
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -43,6 +46,7 @@ a {
   gap: 1rem;
   padding: 1rem 1.5rem;
   background: #4a2c1a;
+  
 }
 .logo {
   display: flex;
@@ -101,6 +105,7 @@ main > section {
 
 /* ---------- PART 8: Cards (grid) ---------- */
 .cards {
+  position: relative;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 1.5rem;
@@ -108,6 +113,7 @@ main > section {
 
 /* ---------- PART 5 & 9: Card box model + badge ---------- */
 .card {
+  position:relative;
   background: white;
   padding: 1rem;
   border: 1px solid #ddd;
@@ -180,4 +186,17 @@ form button {
   form {
     padding: 1rem;
   }
+}
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 5;
+  background: red;
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-radius: 6px;
+  padding: 4px 8px;
+  transform: rotate(8deg);
 }
