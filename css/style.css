@@ -410,3 +410,31 @@ caption {
     display: none;
   }
 }
+
+/* Smoothly animates background colour changes on buttons and navigation links */
+button,
+.btn,
+nav a,
+.nav-list a {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Formats the page for printing by hiding navigation/hero/forms and forcing high-contrast black-on-white menu text */
+@media print {
+  header,
+  .hero,
+  form,
+  .booking-form {
+    display: none;
+  }
+
+  body,
+  table,
+  th,
+  td,
+  thead th,
+  tbody tr:nth-child(even) {
+    background-color: #ffffff;
+    color: #000000;
+  }
+}
