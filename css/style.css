@@ -283,7 +283,11 @@ form button {
   padding: 4px 8px;
   transform: rotate(8deg);
 
+
+
   
+
+
 }
 
 
@@ -410,6 +414,7 @@ caption {
     display: none;
   }
 
+
 }
 
 /* Smoothly animates background colour changes on buttons and navigation links */
@@ -438,4 +443,28 @@ nav a,
     background-color: #ffffff;
     color: #000000;
   }
+
+}
+.booking-form input:focus,
+.booking-form textarea:focus {
+  outline: 3px solid #f5b301;
+  background-color: #fffbe6;
+}
+.booking-form input[type="email"] {
+  background-color: #fff9c4;
+}
+.booking-form button {
+  background-color: #333;
+  color: white;
+}
+
+.booking-form button:hover {
+  background-color: #f5b301;
+  color: #1a1a1a;
+  cursor: pointer;
+}
+.btn {
+  background-color: #f5b301 !important;
+  color: #1a1a1a !important;
+
 }

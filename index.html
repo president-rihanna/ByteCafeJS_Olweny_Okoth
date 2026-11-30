@@ -134,26 +134,20 @@
 
     <!-- ================= CONTACT (form) ================= -->
     <section id="contact" class="contact">
-      <h2>Book a Table</h2>
-      <form class="booking-form" action="#" method="post">
-        <label for="name">Full name</label>
-        <input id="name" name="name" type="text" required>
+  <h2>Book a Table</h2>
+  <form class="booking-form">
+    <label for="name">Name</label>
+    <input id="name" type="text" placeholder="Your name">
 
-        <label for="email">Email</label>
-        <input id="email" name="email" type="email" required>
+    <label for="email">Email</label>
+    <input id="email" type="email" placeholder="you@example.com">
 
-        <label for="date">Date</label>
-        <input id="date" name="date" type="date">
+    <label for="message">Message</label>
+    <textarea id="message" rows="3"></textarea>
 
-        <label for="guests">Guests</label>
-        <input id="guests" name="guests" type="number" min="1" max="12" value="2">
-
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="4"></textarea>
-
-        <button type="submit" class="btn btn-primary">Send booking</button>
-      </form>
-    </section>
+    <button type="submit">Book Now</button>
+  </form>
+</section>
 
   </main>
 
