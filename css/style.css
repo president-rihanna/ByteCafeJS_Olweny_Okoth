@@ -368,3 +368,45 @@ caption {
   font-style: italic;
   margin-top: 0.5rem;
 }
+
+/* Adapts layout for phone screens so content stacks cleanly without cramped columns or horizontal overflow */
+@media (max-width: 640px) {
+  /* Turns off sticky positioning and stacks header items vertically to save vertical screen space */
+  header {
+    position: static;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  /* Centers and wraps navigation links so they stay legible on narrow screens */
+  nav,
+  .nav-list {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  /* Reduces hero padding so text and buttons fit comfortably on small viewports */
+  .hero {
+    padding: 2rem 1rem;
+  }
+
+  /* Stacks booking form controls into a single column with left-aligned labels for easy tapping */
+  form,
+  .booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  form label,
+  .booking-form label {
+    text-align: left;
+  }
+
+  /* Hides the Description column on narrow screens so the menu table stays readable without sideways scrolling */
+  th:nth-child(2),
+  td:nth-child(2) {
+    display: none;
+  }
+}
