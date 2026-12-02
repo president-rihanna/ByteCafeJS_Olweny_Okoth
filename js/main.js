@@ -1,6 +1,7 @@
 // =====================================================================
 // main.js – The Byte Café
 // Team: Partner A ____________________  Partner B ____________________
+// Team: Partner A  Babra Olweny Partner B Rihanna Okoth
 //
 // Loaded with <script type="module">, so it runs after the HTML is parsed.
 // Work through the PARTS in order. Write a short comment above each
@@ -34,6 +35,13 @@ if (isOpen(now.getDay(), now.getHours())) {
   openStatus.textContent = 'Closed - see you soon';
   openStatus.classList.add('is-closed');
 }
+// 3a. Put the current year into <span id="year"> in the footer
+
+
+// 3b. Put greeting(hour) + "!" into <p id="greeting"> (hour = now.getHours())
+
+
+// 3c. Use isOpen(day, hour) to fill <p id="open-status">:
 //     "Open now" + class is-open, or "Closed – see you soon" + class is-closed
 
 
@@ -113,6 +121,12 @@ function renderMenu() {
     menuStatus.textContent = `Showing ${visible.length} of ${menu.length} items`;
   }
 }
+
+
+// 5b. Search box ("input" event)
+
+
+
 // ---------------------------------------------------------------------
 // PART 6 – The order: event delegation + localStorage
 // ---------------------------------------------------------------------
@@ -221,6 +235,27 @@ form.addEventListener('submit', (event) => {
   form.reset();
   document.querySelector('#message-count').textContent = '0 / 200 characters';
 });
+// 7a. Turn off the browser's own bubbles: we show our own messages
+
+
+// 7b. messageFor(input): return a message for the first problem, or ''
+function messageFor(input) {
+  const v = input.validity;
+  if (v.valueMissing) return 'Please fill in this field.';
+  // TODO 7b: typeMismatch, tooShort, rangeUnderflow / rangeOverflow, customError
+  return '';
+}
+
+// 7c. checkField(input): show the message under the field; return true if valid
+
+
+// 7d. Check each input when the user leaves it ("blur")
+
+
+// 7e. Character counter for the message box
+
+
+// 7f. On submit: stop the page reloading, check every field, show the result
 
 
 
@@ -235,3 +270,4 @@ form.addEventListener('submit', (event) => {
 // ---------------------------------------------------------------------
 renderMenu();                  // PART 8: replace with loadMenu();
 renderOrder();
+'n//My changes -added by me
