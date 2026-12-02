@@ -1,4 +1,4 @@
-// Bill Splitter – Part 9 Debug Clinic. This file contains bugs!
+// Bill Splitter - Part 9 Debug Clinic. This file contains bugs
 
 const tips = [0, 10, 15, 20];
 let selectedTip = 0;
@@ -9,7 +9,7 @@ const peopleInput = document.querySelector('#people');
 const result = document.querySelector('#result');
 
 // Create one button per tip
-for (let i = 0; i <= tips.length; i++) {
+for (let i = 0; i < tips.length; i++) {
   const button = document.createElement('button');
   button.type = 'button';
   button.className = 'tip-btn';
@@ -19,7 +19,7 @@ for (let i = 0; i <= tips.length; i++) {
 }
 
 // Remember which tip was clicked
-document.querySelectorAll('.tip-btn').addEventListener('click', (event) => {
+tipBox.addEventListener('click', (event) => {
   selectedTip = Number(event.target.dataset.tip);
   for (const b of tipBox.querySelectorAll('.tip-btn')) {
     b.classList.toggle('selected', b === event.target);
@@ -27,22 +27,25 @@ document.querySelectorAll('.tip-btn').addEventListener('click', (event) => {
 });
 
 // Round to whole shillings
-const round = (x) => { Math.round(x) };
+const round = (x) => { return Math.round(x); };
 
 const formatKsh = (amount) => `KSh ${amount.toLocaleString('en-KE')}`;
 
-document.querySelector('#split-form').addEventListner('submit', (event) => {
-  const bill = billInput.value;
-  let people = Number(peopleInput.value);
+event.preventDefault();
+   const bill = Number(billInput.value);
+     let people = Number(peopleInput.value);
 
-  if (people = 0) {
-    result.textContent = 'Please enter at least 1 person.';
-    return;
+ if (!bill || bill <= 0) {
+   result.textContent = 'Please enter a bill amount.';
+   return;
   }
 
-  const total = 0;
-  total = bill + bill * selectedTip / 100;
+ if (people === 0) {
+   result.textContent = 'Please enter at least 1 person.';
+ }
+  let total = 0;{
+      total = bill + bill * selectedTip / 100;
   const each = round(total / people);
 
   result.innerHtml = `Total with ${selectedTip}% tip: ${formatKsh(total)} – each person pays ${formatKsh(each)}`;
-});
+}
