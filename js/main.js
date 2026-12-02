@@ -115,6 +115,14 @@ document.querySelector('#search').addEventListener('input', (event) => {
   searchText = event.target.value;
   renderMenu();
 });
+const searchInput = document.querySelector('#search');
+searchInput.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    searchInput.value = '';
+    searchText = '';
+    renderMenu();
+  }
+});
 
 // 5c - change renderMenu(): the first line and the status at the end
 function renderMenu() {
@@ -299,7 +307,16 @@ async function loadMenu() {
     menuStatus.classList.add('is-error');
   }
 }
+const themeToggleBtn = document.querySelector('#theme-toggle');
 
+if (localStorage.getItem('darkMode') === 'true') {
+  document.body.classList.add('dark');
+}
+
+themeToggleBtn?.addEventListener('click', () => {
+  const isDark = document.body.classList.toggle('dark');
+  localStorage.setItem('darkMode', String(isDark));
+});
 
 // ---------------------------------------------------------------------
 // Start the page

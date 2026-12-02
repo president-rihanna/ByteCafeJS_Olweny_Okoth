@@ -623,3 +623,7 @@ main > section {             /* child combinator */
   .search input { min-width: 0; }
   .menu-tools { align-items: stretch; flex-direction: column; }
 }
+body.dark {
+  background-color: #18181b;
+  color: #f4f4f5;
+}
