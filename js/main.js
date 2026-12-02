@@ -281,3 +281,28 @@ function messageFor(input) {
 renderMenu();                  // PART 8: replace with loadMenu();
 renderOrder();
 
+// 8 - Hero greeting + Open/Closed badge + Footer year
+const now = new Date();
+const hour = now.getHours();
+const day = now.getDay(); // 0 = Sunday
+
+// Greeting
+let greeting = 'Good evening!';
+if (hour < 12) greeting = 'Good morning!';
+else if (hour < 18) greeting = 'Good afternoon!';
+
+const greetingEl = document.querySelector('#greeting');
+if (greetingEl) greetingEl.textContent = greeting;
+
+// Open / Closed - open Mon-Sat 8am to 10pm, closed Sunday
+const isOpen = day !== 0 && hour >= 8 && hour < 22;
+
+const badge = document.querySelector('#open-badge');
+if (badge) {
+  badge.textContent = isOpen ? 'Open Now' : 'Closed';
+  badge.classList.add(isOpen ? 'is-open' : 'is-closed');
+}
+
+// Footer year
+const yearEl = document.querySelector('#year');
+if (yearEl) yearEl.textContent = now.getFullYear();
