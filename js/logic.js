@@ -60,6 +60,7 @@ export function addToOrder(order, item) {
 // 2i
 export function removeFromOrder(order, id) {
   return order.filter((line) => line.id !== id);
+}
 // 2a. Format a price in shillings: 1250 -> "KSh 1,250"
 //     Hint: a template literal and (1250).toLocaleString('en-KE') gives "1,250"
 export function formatPrice(amount) {
