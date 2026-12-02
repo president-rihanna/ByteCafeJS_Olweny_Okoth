@@ -268,18 +268,6 @@ function messageFor(input) {
   return '';
 }
 
-// 7c. checkField(input): show the message under the field; return true if valid
-
-
-// 7d. Check each input when the user leaves it ("blur")
-
-
-// 7e. Character counter for the message box
-
-
-// 7f. On submit: stop the page reloading, check every field, show the result
-
-
 
 // ---------------------------------------------------------------------
 // PART 8 – Load the menu with fetch() and async/await
