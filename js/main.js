@@ -91,18 +91,6 @@ function createRow(item) {
   return tr;
 }
 
-// 4b. Empty the table body, then add one row per visible item
-function renderMenu() {
-  const visible = menu;        // PART 5: filter by category and search text
-
-  // Clear old rows before appending the current visible menu items
-  menuBody.replaceChildren();
-  for (const item of visible) {
-    menuBody.append(createRow(item));
-  }
-
-  // TODO 5c: update menuStatus ("Showing 4 of 12 items" / "No items match your search.")
-}
 
 // ---------------------------------------------------------------------
 // PART 5 – Events: filter buttons and the search box
@@ -257,16 +245,6 @@ form.addEventListener('submit', (event) => {
   form.reset();
   document.querySelector('#message-count').textContent = '0 / 200 characters';
 });
-// 7a. Turn off the browser's own bubbles: we show our own messages
-
-
-// 7b. messageFor(input): return a message for the first problem, or ''
-function messageFor(input) {
-  const v = input.validity;
-  if (v.valueMissing) return 'Please fill in this field.';
-  // TODO 7b: typeMismatch, tooShort, rangeUnderflow / rangeOverflow, customError
-  return '';
-}
 
 
 // ---------------------------------------------------------------------
@@ -281,28 +259,3 @@ function messageFor(input) {
 renderMenu();                  // PART 8: replace with loadMenu();
 renderOrder();
 
-// 8 - Hero greeting + Open/Closed badge + Footer year
-const now = new Date();
-const hour = now.getHours();
-const day = now.getDay(); // 0 = Sunday
-
-// Greeting
-let greeting = 'Good evening!';
-if (hour < 12) greeting = 'Good morning!';
-else if (hour < 18) greeting = 'Good afternoon!';
-
-const greetingEl = document.querySelector('#greeting');
-if (greetingEl) greetingEl.textContent = greeting;
-
-// Open / Closed - open Mon-Sat 8am to 10pm, closed Sunday
-const isOpen = day !== 0 && hour >= 8 && hour < 22;
-
-const badge = document.querySelector('#open-badge');
-if (badge) {
-  badge.textContent = isOpen ? 'Open Now' : 'Closed';
-  badge.classList.add(isOpen ? 'is-open' : 'is-closed');
-}
-
-// Footer year
-const yearEl = document.querySelector('#year');
-if (yearEl) yearEl.textContent = now.getFullYear();
