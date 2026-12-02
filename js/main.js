@@ -51,9 +51,27 @@ function createRow(item) {
   const name = document.createElement('td');
   name.textContent = item.name;
 
-  // TODO 4a: description, size, price (with class "num") and the Add button cell
+  // Add remaining cells: description, size, right-aligned price, and Add button
+  const description = document.createElement('td');
+  description.textContent = item.description;
 
-  tr.append(name);             // TODO 4a: append all five cells
+  const size = document.createElement('td');
+  size.textContent = item.size;
+
+  const price = document.createElement('td');
+  price.textContent = item.price;
+  price.classList.add('num');
+
+  const action = document.createElement('td');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'add-btn';
+  button.textContent = 'Add';
+  button.dataset.id = item.id;
+  button.setAttribute('aria-label', `Add ${item.name} to your order`);
+  action.append(button);
+
+  tr.append(name, description, size, price, action);
   return tr;
 }
 
@@ -61,7 +79,11 @@ function createRow(item) {
 function renderMenu() {
   const visible = menu;        // PART 5: filter by category and search text
 
-  // TODO 4b
+  // Clear old rows before appending the current visible menu items
+  menuBody.replaceChildren();
+  for (const item of visible) {
+    menuBody.append(createRow(item));
+  }
 
   // TODO 5c: update menuStatus ("Showing 4 of 12 items" / "No items match your search.")
 }
