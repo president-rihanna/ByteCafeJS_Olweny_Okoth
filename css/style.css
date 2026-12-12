@@ -1,4 +1,42 @@
 /* =====================================================================
+<<<<<<< HEAD
+   The Byte Café – Team stylesheet
+   Team members (Driver / Navigator):
+     1. Olweny Babra______________________   2. Rihanna Achieng______________________
+   Write your CSS in the sections below. Keep the comments!
+   Add a short comment above every rule explaining WHY you wrote it.
+   ===================================================================== 
+   
+   /* ---------- PART 4: Custom properties (colours, radius) ---------- */
+:root {
+  --brown: #6b3e26;
+  --cream: #fdf6ec;
+  --dark: #2b1d12;
+  --white: #ffffff;
+}
+
+/* ---------- PART 5: Box model reset - *, *::before, *::after ---------- */
+/* So padding doesn't make boxes bigger */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+/* ---------- PART 4: Typography & colour (body, headings, links) ---------- */
+body {
+  background: var(--cream);
+  color: var(--dark);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+}
+h1, h2, h3 {
+  color: var(--brown);
+}
+a {
+  color: var(--brown);
+  text-decoration: none;
+}
+/* ---------- PART 7 & 9: Header (flexbox + sticky) ---------- */
+=======
    The Byte Café – stylesheet (finished in the CSS lab)
    You do NOT need to change this file in the JavaScript lab.
    The section at the end styles the parts that JavaScript creates.
@@ -72,6 +110,7 @@ a:focus-visible {
 a:active  { color: #8b0000; }
 
 /* ---------- PART 7 & 9: Header – flexbox + sticky positioning ---------- */
+>>>>>>> 7205b5f6c2f648c2becbc35ef377133873274fe2
 .site-header {
   position: sticky;
   top: 0;
@@ -81,6 +120,63 @@ a:active  { color: #8b0000; }
   align-items: center;
   flex-wrap: wrap;
   gap: 1rem;
+<<<<<<< HEAD
+  padding: 1rem 1.5rem;
+  background:var(--brown-dark);
+
+  
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: white;
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+.site-header a {
+  color: white;
+} */
+
+
+/* ---------- PART 6 & 7: Navigation list ---------- */
+.nav-list {
+  display: flex;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav-list a {
+  display: block;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.nav-list a:hover {
+  background: #c9a227;
+  color: #222;
+}
+
+/* ---------- Hero & buttons ---------- */
+.hero {
+  text-align: center;
+  padding: 4rem 1.5rem;
+  background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+}
+.btn, .btn-primary {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  background: #4a2c1a;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ---------- Main sections ---------- */
+main > section {
+=======
   padding: 0.75rem 2rem;
   background-color: var(--brown);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
@@ -166,11 +262,207 @@ a:active  { color: #8b0000; }
 
 /* ---------- Main sections (box model) ---------- */
 main > section {             /* child combinator */
+>>>>>>> 7205b5f6c2f648c2becbc35ef377133873274fe2
   max-width: 1100px;
   margin: 0 auto;
   padding: 4rem 1.5rem;
 }
 
+<<<<<<< HEAD
+/* ---------- PART 8: Cards (grid) ---------- */
+.cards {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+     
+/* ---------- PART 5 & 9: Card box model + badge ---------- */
+.card {
+  position:relative;
+  background: white;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: var(--radius, 12px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* ---------- PART 4: Custom properties (colours, radius) ---------- */
+:root {
+  /* Defines reusable café theme colours and corner radius in one central place */
+  --brown: #6b3e26;
+  --cream: rgb(253 246 236);
+  --gold: hsl(42 86% 63%);
+  --brown-dark: #3e2214;
+  --text: #221812;
+}
+
+
+
+/* Gives headings a classic serif font stack and the main brown brand colour */
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--brown);
+}
+
+/* Makes section h2 headings larger and centred */
+h2 {
+  font-size: 2rem;
+  text-align: center;
+}
+
+/* Adds a small decorative gold bar beneath each h2 heading */
+h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin: 0.5rem auto 0;
+  background-color: var(--gold);
+}
+
+/* Prevents wide images from overflowing containers and removes inline bottom gap */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Styles unvisited links in the primary brown colour */
+a:link {
+  color: var(--brown);
+}
+
+/* Distinguishes visited links with a darker brown tone */
+a:visited {
+  color: var(--brown-dark);
+}
+
+/* Highlights hovered links using the dark text colour */
+a:hover {
+  color: var(--text);
+}
+
+/* Preserves a clear keyboard focus ring for accessibility */
+a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* Gives active (pressed) links a clear visual state */
+a:active {
+  color: var(--brown);
+}
+
+/* ---------- PART 6: Menu table ---------- */
+
+
+/* ---------- PART 6: Lists ---------- */
+.card-list{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(260px, 1 fr)) ;
+gap: 1.5rem;
+}
+
+
+
+/* ---------- PART 8: Booking form (grid) ---------- */
+.booking-form{
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 1.5rem;
+  border-radius: var(--radius,12px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+
+}
+
+
+/* ---------- Footer ---------- */
+footer {
+  background: #4a2c1a;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 2rem;
+}
+
+
+/* ---------- PART 6: Lists ---------- */
+ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ---------- PART 8: Booking form (grid) ---------- */
+form {
+  display: grid;
+  gap: 0.8rem;
+  max-width: 500px;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+}
+
+form input, form select, form textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+form button {
+  background: #6b4423;
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+
+/* ---------- PART 10: Responsive design ---------- */
+@media (max-width: 640px) {
+  ul {
+    flex-direction: column;
+  }
+  form {
+    padding: 1rem;
+  }
+}
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 5;
+  background: red;
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-radius: 6px;
+  padding: 4px 8px;
+  transform: rotate(8deg);
+
+
+
+  
+
+
+}
+
+
+/* ---------- PART 10: Responsive design ---------- */
+/* @media (max-width: 640px) { ... } */
+
+/* Removes default list styling so navigation items can be laid out cleanly in Part 7 */
+.nav-list {
+=======
 /* ---------- PART 8: Cards – grid ---------- */
 .card-list {
   display: grid;
@@ -558,11 +850,239 @@ main > section {             /* child combinator */
 }
 
 .order-list {
+>>>>>>> 7205b5f6c2f648c2becbc35ef377133873274fe2
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
+<<<<<<< HEAD
+/* Uses uppercase Roman numerals for ordered event lists */
+.event-list {
+  list-style-type: upper-roman;
+}
+
+/* Styles event list markers in rich brand brown and bold weight for readability */
+.event-list li::marker {
+  color: var(--brown);
+  font-weight: bold;
+}
+
+/* Uses square markers inside the item flow for feature lists */
+.feature-list {
+  list-style-type: square;
+  list-style-position: inside;
+}
+
+/* Adds a dashed divider between adjacent feature items without putting one above the first item */
+.feature-list li + li {
+  border-top: 1px dashed var(--brown);
+  padding-top: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+/* Makes the menu table span full width with collapsed borders for crisp cell lines */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Gives table cells comfortable spacing and left alignment for scannability */
+th,
+td {
+  padding: 0.65rem 0.85rem;
+  text-align: left;
+}
+
+/* Highlights the header row with a dark brown background and high-contrast white text */
+thead th {
+  background-color: var(--brown-dark);
+  color: #ffffff;
+}
+
+/* Alternates row shading in tbody for easier scanning across columns */
+tbody tr:nth-child(even) {
+  background-color: var(--cream);
+}
+
+/* Provides visual hover feedback when a user moves across a table row */
+tbody tr:hover {
+  background-color: rgba(107, 62, 38, 0.12);
+}
+
+/* Emphasizes item names in the first column so rows are easy to scan */
+th:first-child,
+td:first-child {
+  font-weight: bold;
+}
+
+/* Aligns price values in the last column to the right for clean decimal alignment */
+th:last-child,
+td:last-child {
+  text-align: right;
+}
+
+/* Places the table caption below the table and italicizes it for subtle labeling */
+caption {
+  caption-side: bottom;
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
+/* Adapts layout for phone screens so content stacks cleanly without cramped columns or horizontal overflow */
+@media (max-width: 640px) {
+  /* Turns off sticky positioning and stacks header items vertically to save vertical screen space */
+  header {
+    position: static;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  /* Centers and wraps navigation links so they stay legible on narrow screens */
+  nav,
+  .nav-list {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  /* Reduces hero padding so text and buttons fit comfortably on small viewports */
+  .hero {
+    padding: 2rem 1rem;
+  }
+
+  /* Stacks booking form controls into a single column with left-aligned labels for easy tapping */
+  form,
+  .booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  form label,
+  .booking-form label {
+    text-align: left;
+  }
+
+  /* Hides the Description column on narrow screens so the menu table stays readable without sideways scrolling */
+  th:nth-child(2),
+  td:nth-child(2) {
+    display: none;
+  }
+
+
+}
+
+/* Smoothly animates background colour changes on buttons and navigation links */
+button,
+.btn,
+nav a,
+.nav-list a {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Formats the page for printing by hiding navigation/hero/forms and forcing high-contrast black-on-white menu text */
+@media print {
+  header,
+  .hero,
+  form,
+  .booking-form {
+    display: none;
+  }
+
+  body,
+  table,
+  th,
+  td,
+  thead th,
+  tbody tr:nth-child(even) {
+    background-color: #ffffff;
+    color: #000000;
+  }
+
+}
+.booking-form input:focus,
+.booking-form textarea:focus {
+  outline: 3px solid #f5b301;
+  background-color: #fffbe6;
+}
+.booking-form input[type="email"] {
+  background-color: #fff9c4;
+}
+.booking-form button {
+  background-color: #333;
+  color: white;
+}
+
+.booking-form button:hover {
+  background-color: #f5b301;
+  color: #1a1a1a;
+  cursor: pointer;
+}
+.btn {
+  background-color: #f5b301 !important;
+  color: #1a1a1a !important;
+
+}
+/* HEADER - dark brown, white text */
+.site-header {
+  background: #4A2C1A;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+}
+.site-header .logo span {
+  color: white !important;
+  font-size: 18px;
+  font-weight: bold;
+}
+.nav-list { display: flex; gap: 20px; list-style: none; }
+.nav-list a { color: white !important; text-decoration: none; }
+
+/* HERO - brown box, white text */
+.hero {
+  background: #8B5A2B;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+.hero h1 { color: white !important; font-size: 32px; }
+.hero .tagline { color: white !important; margin: 10px 0 20px; }
+
+/* YELLOW BUTTON */
+.btn-primary {
+  background: #FFC107 !important;
+  color: #333 !important;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+}
+/* SPECIALS - SIDE BY SIDE - REAL NAMES */
+.card-list {
+  display: flex !important;
+  flex-direction: row !important;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 230px !important;
+  flex: none !important;
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: left;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+=======
 .order-list li {
   display: flex;
   align-items: center;
@@ -627,4 +1147,5 @@ main > section {             /* child combinator */
 body.dark {
   background-color: #18181b;
   color: #f4f4f5;
+>>>>>>> 7205b5f6c2f648c2becbc35ef377133873274fe2
 }
